@@ -1,0 +1,21 @@
+# Environment — NEVER commit
+.env
+.env.local
+.env.production
+
+# Dependencies
+node_modules/
+.npm/
+
+# Build outputs
+dist/
+.vercel/
+.next/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+*.swp
